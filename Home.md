@@ -1,7 +1,12 @@
 Welcome to the RuoXuan_Wang wiki!
 
-This is my Journal for the course BCB420, and each entry will be linked to this page.
+This is Rochelle's Journal for the course BCB420, and each entry will be linked to this page.
 
 The purpose of this journal is to document my work in this course, including general notes, results, data transformations, parameters, code version, errors encountered, etc.
 
-# Pages
+# About Me
+* BCB spec; Neuroscience major
+* 4th year
+
+# Journal Pages
+[1. Account Set-Up](https://github.com/bcb420-2022/RuoXuan_Wang/wiki/1.-Account-Set-Up)
