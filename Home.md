@@ -10,3 +10,5 @@ The purpose of this journal is to document my work in this course, including gen
 
 # Journal Pages
 [1. Account Set-Up](https://github.com/bcb420-2022/RuoXuan_Wang/wiki/1.-Account-Set-Up)
+[2. R Basics Quiz Review](https://github.com/bcb420-2022/RuoXuan_Wang/wiki/2.-R-Basics-Quiz-Review)
+[3. Assignment 1: Data set selection and initial Processing](https://github.com/bcb420-2022/RuoXuan_Wang/wiki/3.-Assignment-1:-Data-set-selection-and-initial-Processing)
